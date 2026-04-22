@@ -1,0 +1,40 @@
+# Apple startsida – HTML och CSS - George & Marin
+
+## Originalhemsida
+https://www.apple.com/
+
+## Beskrivning
+Det här projektet är en gruppuppgift där vi har återskapat Apples startsida med HTML och CSS. Målet var att efterlikna layouten och designen så nära originalet som möjligt.
+
+## Avgränsningar
+Vi har valt, utifrån lärarens råd, att inte implementera alla animationer och avancerade interaktiva delar från Apples riktiga hemsida. Fokus låg istället på layout, struktur och styling med HTML och CSS. Vi har även förenklat vissa sektioner för att hinna klart inom tidsramen och för att hålla koden mer överskådlig.
+
+## Syfte
+Syftet med uppgiften var att träna på:
+- HTML-struktur
+- CSS och layout
+- Flexbox och grid
+- Hur en modern webbsida är uppbyggd
+
+## Teknik
+- HTML
+- CSS
+- Flexbox
+- CSS Grid
+- Font Awesome (för ikoner)
+
+## Struktur
+Projektet består av följande filer:
+- index.html
+- style.css
+- bilder
+
+## Genomförande
+Vi började med att bygga upp HTML-strukturen och delade upp sidan i olika sektioner. Därefter arbetade vi med CSS för att skapa layout och styling som liknar Apples hemsida. Vi använde oss av Flexbox för navigation och centrering samt Grid för vissa sektioner med flera rutor.
+
+## Funktioner
+- Fast navigation högst upp på sidan
+- Hero-sektioner för olika produkter
+- Sektioner med bilder och text
+- Responsiv layout som är anpassad för olika skärmstorlekar
+- Ikoner från Font Awesome
